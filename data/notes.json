@@ -1,0 +1,47 @@
+[
+	{
+		"id": "n1",
+		"ownerID": "u1",
+		"title": "Grocery list",
+		"body": "Buy milk, eggs, bread, and spinach.",
+		"tags": ["personal", "errands"],
+		"createdAt": "2026-05-20T09:00:00.000Z",
+		"updatedAt": "2026-05-20T09:00:00.000Z"
+	},
+	{
+		"id": "n2",
+		"ownerID": "u2",
+		"title": "Project ideas",
+		"body": "Notes on potential side projects: note-taking app, habit tracker.",
+		"tags": ["work", "ideas"],
+		"createdAt": "2026-05-19T15:30:00.000Z",
+		"updatedAt": "2026-05-20T10:15:00.000Z"
+	},
+	{
+		"id": "n3",
+		"ownerID": "u3",
+		"title": "Meeting summary",
+		"body": "Discussed Q3 roadmap; action items assigned to Alice and Bob.",
+		"tags": ["work", "meeting"],
+		"createdAt": "2026-05-18T11:45:00.000Z",
+		"updatedAt": "2026-05-18T12:00:00.000Z"
+	},
+	{
+		"id": "n4",
+		"ownerID": "u4",
+		"title": "Ideas for dinner",
+		"body": "Try the new pasta recipe with roasted tomatoes and basil.",
+		"tags": ["personal", "food"],
+		"createdAt": "2026-05-20T17:20:00.000Z",
+		"updatedAt": "2026-05-20T17:20:00.000Z"
+	},
+	{
+		"id": "n5",
+		"ownerID": "u5",
+		"title": "Reading list",
+		"body": "Finish 'Deep Work' and start 'Atomic Habits'.",
+		"tags": ["personal", "reading"],
+		"createdAt": "2026-05-01T08:00:00.000Z",
+		"updatedAt": "2026-05-05T09:00:00.000Z"
+	}
+]

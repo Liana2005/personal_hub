@@ -1,0 +1,32 @@
+[
+	{
+		"id": "u1",
+		"username": "alice",
+		"passwordHash": "$2b$10$7dG8h1Qk9aXf2ZpV3s6U6uLQm9YvT1nKq8e5r4t2y1w0z9aBcdE6",
+		"createdAt": "2026-05-20T12:00:00.000Z"
+	},
+	{
+		"id": "u2",
+		"username": "bob",
+		"passwordHash": "$2b$10$kY3hJ9wV2pQm6sX4tZr1uOeN7cB0aL5yH8v2d3f6g7h9j0kL1mN2",
+		"createdAt": "2026-05-20T12:01:00.000Z"
+	},
+	{
+		"id": "u3",
+		"username": "carol",
+		"passwordHash": "$2b$10$A1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r8S9t0U1v2W3x4Y5z6",
+		"createdAt": "2026-05-20T12:02:00.000Z"
+	},
+	{
+		"id": "u4",
+		"username": "dave",
+		"passwordHash": "$2b$10$Z9y8X7w6V5u4T3s2R1q0P9o8N7m6L5k4J3h2G1f0E9d8C7b6A5",
+		"createdAt": "2026-05-20T12:03:00.000Z"
+	},
+	{
+		"id": "u5",
+		"username": "eve",
+		"passwordHash": "$2b$10$Q1w2E3r4T5y6U7i8O9p0A1s2D3f4G5h6J7k8L9z0X1c2V3b4N5m6",
+		"createdAt": "2026-05-20T12:04:00.000Z"
+	}
+]
